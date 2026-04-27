@@ -1,0 +1,10 @@
+[
+  { "user_id": 1, "name": "Aarav Sharma", "email": "aarav@zen.com", "batch": "B40WD1", "mentor_id": 101, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 2, "name": "Priya Patel", "email": "priya@zen.com", "batch": "B40WD1", "mentor_id": 101, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 3, "name": "Rohan Verma", "email": "rohan@zen.com", "batch": "B40WD1", "mentor_id": 102, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 4, "name": "Sneha Iyer", "email": "sneha@zen.com", "batch": "B40WD2", "mentor_id": 102, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 5, "name": "Vikram Rao", "email": "vikram@zen.com", "batch": "B40WD2", "mentor_id": 103, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 6, "name": "Ananya Nair", "email": "ananya@zen.com", "batch": "B40WD2", "mentor_id": 103, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 7, "name": "Karthik Menon", "email": "karthik@zen.com", "batch": "B40WD1", "mentor_id": 104, "created_at": { "$date": "2020-09-01T00:00:00Z" } },
+  { "user_id": 8, "name": "Divya Krishnan", "email": "divya@zen.com", "batch": "B40WD1", "mentor_id": 104, "created_at": { "$date": "2020-09-01T00:00:00Z" } }
+]

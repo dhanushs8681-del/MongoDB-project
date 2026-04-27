@@ -1,0 +1,69 @@
+[
+  {
+    "task_id": 1,
+    "task_name": "Build Portfolio Page",
+    "topic_id": 1,
+    "assigned_on": { "$date": "2020-09-22T00:00:00Z" },
+    "due_date": { "$date": "2020-09-29T00:00:00Z" },
+    "submissions": [
+      { "user_id": 1, "submitted": true, "submitted_on": { "$date": "2020-09-28T00:00:00Z" } },
+      { "user_id": 2, "submitted": true, "submitted_on": { "$date": "2020-09-29T00:00:00Z" } }
+    ]
+  },
+  {
+    "task_id": 2,
+    "task_name": "JS Array Exercises",
+    "topic_id": 2,
+    "assigned_on": { "$date": "2020-10-06T00:00:00Z" },
+    "due_date": { "$date": "2020-10-13T00:00:00Z" },
+    "submissions": [
+      { "user_id": 1, "submitted": true, "submitted_on": { "$date": "2020-10-12T00:00:00Z" } },
+      { "user_id": 3, "submitted": true, "submitted_on": { "$date": "2020-10-13T00:00:00Z" } },
+      { "user_id": 5, "submitted": false, "submitted_on": null }
+    ]
+  },
+  {
+    "task_id": 3,
+    "task_name": "DOM Todo App",
+    "topic_id": 3,
+    "assigned_on": { "$date": "2020-10-11T00:00:00Z" },
+    "due_date": { "$date": "2020-10-18T00:00:00Z" },
+    "submissions": [
+      { "user_id": 1, "submitted": true, "submitted_on": { "$date": "2020-10-17T00:00:00Z" } },
+      { "user_id": 2, "submitted": false, "submitted_on": null },
+      { "user_id": 4, "submitted": false, "submitted_on": null }
+    ]
+  },
+  {
+    "task_id": 4,
+    "task_name": "React Counter App",
+    "topic_id": 4,
+    "assigned_on": { "$date": "2020-10-19T00:00:00Z" },
+    "due_date": { "$date": "2020-10-26T00:00:00Z" },
+    "submissions": [
+      { "user_id": 3, "submitted": true, "submitted_on": { "$date": "2020-10-25T00:00:00Z" } },
+      { "user_id": 5, "submitted": false, "submitted_on": null },
+      { "user_id": 6, "submitted": false, "submitted_on": null }
+    ]
+  },
+  {
+    "task_id": 5,
+    "task_name": "React Hooks Practice",
+    "topic_id": 5,
+    "assigned_on": { "$date": "2020-10-26T00:00:00Z" },
+    "due_date": { "$date": "2020-10-30T00:00:00Z" },
+    "submissions": [
+      { "user_id": 1, "submitted": true, "submitted_on": { "$date": "2020-10-29T00:00:00Z" } },
+      { "user_id": 2, "submitted": false, "submitted_on": null },
+      { "user_id": 4, "submitted": false, "submitted_on": null }
+    ]
+  },
+  {
+    "task_id": 6,
+    "task_name": "Node Server Setup",
+    "topic_id": 6,
+    "assigned_on": { "$date": "2020-11-03T00:00:00Z" },
+    "due_date": { "$date": "2020-11-10T00:00:00Z" },
+    "submissions": []
+  }
+]

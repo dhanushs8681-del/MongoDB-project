@@ -1,0 +1,10 @@
+[
+  { "user_id": 1, "problems_solved": 120, "last_solved_at": { "$date": "2020-10-28T12:00:00Z" } },
+  { "user_id": 2, "problems_solved": 85, "last_solved_at": { "$date": "2020-10-25T12:00:00Z" } },
+  { "user_id": 3, "problems_solved": 200, "last_solved_at": { "$date": "2020-10-30T12:00:00Z" } },
+  { "user_id": 4, "problems_solved": 45, "last_solved_at": { "$date": "2020-10-20T12:00:00Z" } },
+  { "user_id": 5, "problems_solved": 150, "last_solved_at": { "$date": "2020-10-29T12:00:00Z" } },
+  { "user_id": 6, "problems_solved": 60, "last_solved_at": { "$date": "2020-10-22T12:00:00Z" } },
+  { "user_id": 7, "problems_solved": 175, "last_solved_at": { "$date": "2020-10-31T12:00:00Z" } },
+  { "user_id": 8, "problems_solved": 95, "last_solved_at": { "$date": "2020-10-27T12:00:00Z" } }
+]

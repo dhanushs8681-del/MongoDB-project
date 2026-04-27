@@ -1,0 +1,9 @@
+[
+  { "drive_id": 1, "company_name": "Infosys", "drive_date": { "$date": "2020-10-10T00:00:00Z" }, "students_appeared": [1, 2, 3] },
+  { "drive_id": 2, "company_name": "TCS", "drive_date": { "$date": "2020-10-16T00:00:00Z" }, "students_appeared": [1, 3, 5, 7] },
+  { "drive_id": 3, "company_name": "Wipro", "drive_date": { "$date": "2020-10-20T00:00:00Z" }, "students_appeared": [2, 4, 6] },
+  { "drive_id": 4, "company_name": "Accenture", "drive_date": { "$date": "2020-10-25T00:00:00Z" }, "students_appeared": [3, 5, 7, 8] },
+  { "drive_id": 5, "company_name": "Cognizant", "drive_date": { "$date": "2020-10-30T00:00:00Z" }, "students_appeared": [1, 4, 6, 8] },
+  { "drive_id": 6, "company_name": "Zoho", "drive_date": { "$date": "2020-11-05T00:00:00Z" }, "students_appeared": [3, 7] },
+  { "drive_id": 7, "company_name": "Freshworks", "drive_date": { "$date": "2020-09-28T00:00:00Z" }, "students_appeared": [1, 2] }
+]
